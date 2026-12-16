@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FIELDNOTES — 8 Expeditions, 72 Fair Differences</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="masthead">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">✦</div>
+      <div>
+        <h1>FIELDNOTES</h1>
+        <p class="tagline">8 Expeditions · 72 Fair Differences · an illustrated spot-the-difference atlas</p>
+      </div>
+    </div>
+    <div class="expedition-head">
+      <div id="expedition-kicker">EXPEDITION 01 / 08</div>
+      <div id="expedition-name">Rooftop Apiary</div>
+      <div id="expedition-note">Dawn over the hives. Nine things shifted in the night.</div>
+    </div>
+    <div class="live-badge"><span class="live-dot"></span>LIVE HUNT</div>
+  </header>
+
+  <section id="stat-strip" aria-label="Hunt status">
+    <div class="stat"><span class="stat-label">FOUND</span><strong id="stat-found">0 / 9</strong></div>
+    <div class="stat warn"><span class="stat-label">REMAINING</span><strong id="stat-remaining">9</strong></div>
+    <div class="stat"><span class="stat-label">TIME</span><strong id="stat-time">2:00</strong>
+      <div class="time-bar"><div id="time-fill"></div></div>
+    </div>
+    <div class="stat"><span class="stat-label">SCORE</span><strong id="stat-score">0</strong></div>
+    <div class="stat"><span class="stat-label">STREAK</span><strong id="stat-streak">×0</strong></div>
+    <div class="stat"><span class="stat-label">HINTS</span><strong id="stat-hints">3</strong></div>
+    <div class="stat atlas-stat"><span class="stat-label">ATLAS</span><strong id="stat-atlas">0 / 72</strong></div>
+  </section>
+
+  <main id="panels">
+    <figure class="panel-wrap">
+      <figcaption><span class="panel-tag tag-a">A · ORIGINAL</span><span class="panel-sub">as the field artist drew it</span></figcaption>
+      <div class="panel" id="panel-a" tabindex="0" role="application" aria-label="Original picture. Click a difference, or use arrow keys and Enter."></div>
+    </figure>
+    <div id="versus" aria-hidden="true"><span>vs</span></div>
+    <figure class="panel-wrap">
+      <figcaption><span class="panel-tag tag-b">B · ALTERED</span><span class="panel-sub">nine fair changes hide here</span></figcaption>
+      <div class="panel" id="panel-b" tabindex="0" role="application" aria-label="Altered picture. Click a difference, or use arrow keys and Enter."></div>
+    </figure>
+    <div id="lens" hidden><div id="lens-view"></div><div id="lens-ring"></div></div>
+    <div id="toast" hidden></div>
+    <div id="overlay" hidden></div>
+  </main>
+
+  <section id="lower">
+    <div id="found-log-wrap">
+      <div class="lower-title">FIELD LOG — differences found</div>
+      <ol id="found-log"><li class="log-empty">Nothing circled yet. Study both plates, then click either one.</li></ol>
+    </div>
+    <nav id="atlas-nav" aria-label="Expeditions"></nav>
+    <div id="controls-legend">
+      <div class="lower-title">CONTROLS</div>
+      <div class="keys">
+        <span><kbd>Click</kbd> mark</span>
+        <span><kbd>←↑↓→</kbd> reticle</span>
+        <span><kbd>Enter</kbd> guess</span>
+        <span><kbd>Tab</kbd> panel</span>
+        <span><kbd>M</kbd> magnifier</span>
+        <span><kbd>H</kbd> hint −75</span>
+        <span><kbd>P</kbd> pause</span>
+        <span><kbd>N</kbd> next</span>
+        <span><kbd>Esc</kbd> close</span>
+      </div>
+      <div class="buttons">
+        <button id="btn-magnifier" type="button">Magnifier <kbd>M</kbd></button>
+        <button id="btn-hint" type="button">Hint <kbd>H</kbd></button>
+        <button id="btn-pause" type="button">Pause <kbd>P</kbd></button>
+        <button id="btn-restart" type="button">Restart plate</button>
+        <button id="btn-next" type="button">Next expedition <kbd>N</kbd></button>
+      </div>
+    </div>
+  </section>
+  <p id="status" role="status" aria-live="polite"></p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
